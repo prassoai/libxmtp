@@ -1940,7 +1940,7 @@ __metadata:
     vite: "npm:^6.2.0"
     vite-tsconfig-paths: "npm:^5.1.4"
     vitest: "npm:^3.0.4"
-    zx: "npm:^8.4.0"
+    zx: "npm:^8.8.5"
   languageName: unknown
   linkType: soft
 
@@ -4180,11 +4180,11 @@ __metadata:
   languageName: node
   linkType: hard
 
-"zx@npm:^8.4.0":
-  version: 8.4.0
-  resolution: "zx@npm:8.4.0"
+"zx@npm:^8.8.5":
+  version: 8.8.5
+  resolution: "zx@npm:8.8.5"
   bin:
     zx: build/cli.js
-  checksum: 10/ee12775d31c95c99f0bacf14d36925a0bcd4be6f6636f7c96a386e8c0214a7ae1616836475ff9cfed6d8a8f7f37c91a858e21ddb0fe3ccda1a5671f60f596216
+  checksum: 10/29e68a7a2f37b58e1140404655ec5d2f1ab1ab93f385d97192b37929972de61826a106bbc12bbf1fbd29bc649e119cad897c0c1b1751d4e9e01bc7d7629dc86e
   languageName: node
   linkType: hard
